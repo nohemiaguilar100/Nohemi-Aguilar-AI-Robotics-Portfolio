@@ -30,5 +30,10 @@ This project requires a SunFounder PiDog robot, a Raspberry Pi with the PiDog Py
 ```bash
 python3 marmaduke_show2.py
 ```
+## Project Demonstration
+
+Watch Marmaduke performing the programmed movements in my robotics project.
+
+[Watch Marmaduke's Demonstration](https://youtube.com/shorts/d8QRz1fqhlE)
 
 **Note:** The dance routine uses preset PiDog actions. Actual movements depend on the robot's hardware condition. Do not run the routine with a damaged or overheating servo.
