@@ -17,3 +17,18 @@ I would like to add walking, turning, and better synchronization between the mov
 
 ## Source Code
 See `marmaduke_show2.py` for the Python program. The code requires SunFounder PiDog hardware and its Python library.
+## How to Run
+
+This project requires a SunFounder PiDog robot, a Raspberry Pi with the PiDog Python library installed, and FFmpeg (including ffplay).
+
+1. Connect and power on the PiDog.
+2. Set up the SunFounder PiDog software following the manufacturer's instructions.
+3. Place a legally obtained MP3 file at `/home/user08/marmaduke_music.mp3`, or update the path in the Python code.
+4. Open a terminal in the folder containing `marmaduke_show2.py`.
+5. Run:
+
+```bash
+python3 marmaduke_show2.py
+```
+
+**Note:** The dance routine uses preset PiDog actions. Actual movements depend on the robot's hardware condition. Do not run the routine with a damaged or overheating servo.
